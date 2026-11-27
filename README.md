@@ -1,7 +1,7 @@
 
 
 
-${\color{#002346}𝙷𝚎𝚕𝚕𝚘}$
+
 
 
 <div align=center>
