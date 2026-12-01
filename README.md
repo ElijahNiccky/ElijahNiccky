@@ -4,7 +4,7 @@
 
 
 <div align=horizontal>
- <img src="https://github.com/user-attachments/assets/74472176-09a0-497f-800c-50b02e9cac8c"width="15%" />  ${\color{#002831}test}$  <img src="https://github.com/user-attachments/assets/9568a9b8-84a6-4a60-8025-4a9850fa19d8"width="16%"/>
+ <img src="https://github.com/user-attachments/assets/74472176-09a0-497f-800c-50b02e9cac8c"width="15%" />  <img src="https://github.com/user-attachments/assets/9568a9b8-84a6-4a60-8025-4a9850fa19d8"width="16%"/>
  </div>
 
  
